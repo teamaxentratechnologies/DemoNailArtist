@@ -1,0 +1,6 @@
+{
+  "name": "Nail Atelier",
+  "description": "Luxury nail artist studio landing page showcasing bespoke manicures, editorial nail art portfolio, transparent demo pricing, and WhatsApp appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
